@@ -25,7 +25,7 @@ This project was developed as part of a Python Developer application task. It pr
 
 ```text
 .
-├── app.py                  # Streamlit UI
+├── ui.py                  # Streamlit UI
 ├── client.py               # CLI entry point
 ├── orders.py               # Binance API wrapper
 ├── logger.py               # Logging utility
@@ -123,7 +123,7 @@ uv run python client.py BTCUSDT SELL LIMIT 0.01 --price 65000
 ## Running the Streamlit UI
 
 ```bash
-uv run streamlit run app.py
+uv run streamlit run ui.py
 ```
 
 Enter your Binance Futures Testnet API Key and Secret Key in the sidebar, connect, and place orders.
